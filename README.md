@@ -159,7 +159,7 @@ Steps
 
 Clone the repo:
 
-git clone https://github.com/your-username/banking-management-system.git
+git clone https:https://github.com/prashantbhart/Banking_Management_System.git
 cd banking-management-system
 
 
